@@ -407,7 +407,7 @@
     </p>
 
     <!-- App Store 下载按钮 -->
-    <a class="badge" id="appStoreBtn" href="#" target="_blank" rel="noopener">
+    <a class="badge" id="appStoreBtn" href="https://apps.apple.com/app/id6772855173" target="_blank" rel="noopener">
       <svg viewBox="0 0 384 512" aria-hidden="true">
         <path fill="#fff" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
       </svg>
@@ -424,7 +424,16 @@
     <p class="eyebrow">八个去处</p>
     <h2>各自归位,互不打扰</h2>
     <p class="lead">灵感是灵感,纪念是纪念,工作不会污染生活。</p>
-    <div class="cats" id="cats"></div>
+    <div class="cats">
+      <div class="cat"><div class="dot" style="background:#E89968"></div><div class="name">灵感</div><div class="hint">一闪而过的念头</div></div>
+      <div class="cat"><div class="dot" style="background:#7DB59E"></div><div class="name">日常</div><div class="hint">今日要做的事</div></div>
+      <div class="cat"><div class="dot" style="background:#C56F92"></div><div class="name">纪念</div><div class="hint">生日 · 约定</div></div>
+      <div class="cat"><div class="dot" style="background:#B89B6A"></div><div class="name">购物</div><div class="hint">想买的东西</div></div>
+      <div class="cat"><div class="dot" style="background:#7B6FB0"></div><div class="name">阅读</div><div class="hint">记下的句子</div></div>
+      <div class="cat"><div class="dot" style="background:#D17C6E"></div><div class="name">健康</div><div class="hint">身体与就医</div></div>
+      <div class="cat"><div class="dot" style="background:#7A8696"></div><div class="name">工作</div><div class="hint">会议 · 客户</div></div>
+      <div class="cat"><div class="dot" style="background:#A99F8E"></div><div class="name">未分类</div><div class="hint">其他一切</div></div>
+    </div>
   </section>
 
   <!-- ─────────── 特性 ─────────── -->
@@ -546,7 +555,7 @@
   <!-- ─────────── 底部 CTA ─────────── -->
   <section class="cta-foot">
     <p>如果你也想要一个安静的地方,放下今天的事。</p>
-    <a class="badge" id="appStoreBtn2" href="#" target="_blank" rel="noopener">
+    <a class="badge" id="appStoreBtn2" href="https://apps.apple.com/app/id6772855173" target="_blank" rel="noopener">
       <svg viewBox="0 0 384 512" aria-hidden="true">
         <path fill="#fff" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/>
       </svg>
@@ -559,66 +568,26 @@
 
   <!-- ─────────── 页脚 ─────────── -->
   <footer>
-    <div class="links" id="footerLinks"></div>
-    <div id="copyright">© 2026 Houlei Peng · 拾光 Afterglow</div>
+    <div class="links">
+      <a href="https://gist.github.com/QA-Ray/d58a5de4113d51ba335bbcfcc6dfd9f1" target="_blank" rel="noopener">隐私政策</a>
+      <a href="mailto:rayphl34723@gmail.com">联系开发者</a>
+    </div>
+    <div id="copyright">© 2026 Houlei Peng · 拾光 · Afterglow</div>
   </footer>
 
 </div>
 
 <script>
   /* ════════════════════════════════════════════════════════
-     CONFIG · 官网配置 —— 只改这里
+     官网配置 · 换下载链接只动这一行。
+     HTML 里两个下载按钮已写死同一链接作为无 JS 兜底,
+     这里只是“一处改、两处生效”的便利覆盖。
      ════════════════════════════════════════════════════════ */
-  const CONFIG = {
-    // 苹果商店下载链接(把数字 ID 换成你的即可)
-    APP_STORE_ID:  "6772855173",
-    APP_STORE_URL: "https://apps.apple.com/app/id6772855173",
+  var APP_STORE_URL = "https://apps.apple.com/app/id6772855173";
 
-    // 文案
-    subtitle: "写给自己的生活备忘录",
-
-    // 页脚链接 & 联系方式
-    privacyUrl:   "https://gist.github.com/QA-Ray/d58a5de4113d51ba335bbcfcc6dfd9f1",
-    supportUrl:   "https://raypg-coder.github.io/shiguang-web/",
-    supportEmail: "rayphl34723@gmail.com",
-  };
-
-  // 八个去处(色值取自 App theme.ts 的渐变端点)
-  const CATS = [
-    { name: "灵感",  hint: "一闪而过的念头", c: "#E89968" },
-    { name: "日常",  hint: "今日要做的事",   c: "#7DB59E" },
-    { name: "纪念",  hint: "生日 · 约定",    c: "#C56F92" },
-    { name: "购物",  hint: "想买的东西",     c: "#B89B6A" },
-    { name: "阅读",  hint: "记下的句子",     c: "#7B6FB0" },
-    { name: "健康",  hint: "身体与就医",     c: "#D17C6E" },
-    { name: "工作",  hint: "会议 · 客户",    c: "#7A8696" },
-    { name: "未分类", hint: "其他一切",       c: "#A99F8E" },
-  ];
-
-  /* ── 应用配置 ── */
-  // 下载按钮
   document.querySelectorAll("#appStoreBtn, #appStoreBtn2").forEach(function (a) {
-    a.href = CONFIG.APP_STORE_URL;
+    a.href = APP_STORE_URL;
   });
-  document.getElementById("subtitle").textContent = CONFIG.subtitle;
-
-  // 分类网格
-  const catsEl = document.getElementById("cats");
-  catsEl.innerHTML = CATS.map(function (cat) {
-    return (
-      '<div class="cat">' +
-        '<div class="dot" style="background:' + cat.c + '"></div>' +
-        '<div class="name">' + cat.name + "</div>" +
-        '<div class="hint">' + cat.hint + "</div>" +
-      "</div>"
-    );
-  }).join("");
-
-  // 页脚链接
-  document.getElementById("footerLinks").innerHTML =
-    '<a href="' + CONFIG.privacyUrl + '" target="_blank" rel="noopener">隐私政策</a>' +
-    '<a href="' + CONFIG.supportUrl + '" target="_blank" rel="noopener">支持</a>' +
-    '<a href="mailto:' + CONFIG.supportEmail + '">联系开发者</a>';
 </script>
 
 </body>
